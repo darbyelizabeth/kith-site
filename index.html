@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kith — a private notebook for your friendships</title>
+<style>
+  :root {
+    --bg: #FBF6EB; --card: #FFFFFF; --text: #15244F;
+    --muted: #5A6284; --accent: #2F93AB; --border: #E5DECC;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0C1227; --card: #181D33; --text: #F2ECDC;
+      --muted: #9CA1B6; --accent: #58B7CF; --border: #2A3050;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    min-height: 100vh; display: flex; align-items: center; justify-content: center;
+  }
+  main { max-width: 560px; padding: 48px 24px; text-align: center; }
+  .mark {
+    width: 96px; height: 96px; border-radius: 22px; background: #15244F;
+    display: flex; align-items: center; justify-content: center; margin: 0 auto 24px;
+  }
+  .mark span { color: #FBF6EB; font-size: 52px; font-weight: 800; }
+  .mark b { color: #F5BD38; font-size: 52px; }
+  h1 { font-size: 34px; margin: 0 0 8px; }
+  .tag { color: var(--muted); font-size: 19px; margin-bottom: 28px; }
+  .body { font-size: 17px; margin-bottom: 32px; }
+  .links { display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; }
+  a { color: var(--accent); font-weight: 600; text-decoration: none; }
+  .foot { margin-top: 40px; color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark"><span>K</span><b>.</b></div>
+  <h1>Kith</h1>
+  <p class="tag">A private notebook for your friendships.</p>
+  <p class="body">
+    Remember birthdays, keep up with the people you love, plan the next
+    get-together, and hold onto the memories — all of it stored only on your
+    phone, encrypted, never on anyone’s servers.
+  </p>
+  <div class="links">
+    <a href="mailto:darbyelizabeth@gmail.com">Support</a>
+    <a href="privacy.html">Privacy Policy</a>
+  </div>
+  <p class="foot">Coming to the App Store.</p>
+</main>
+</body>
+</html>
